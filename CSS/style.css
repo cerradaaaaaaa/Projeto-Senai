@@ -23,7 +23,7 @@ h4 {
 
 #ftintro {
     height: 450px;
-    position: center top;
+    position: absolute;
     z-index: -1;
     filter: opacity(0.8) sepia(1);
 }
