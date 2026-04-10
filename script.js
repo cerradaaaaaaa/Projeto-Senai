@@ -1,0 +1,40 @@
+const albuns = [
+    {
+        titulo: "THRILLER (1982)",
+        capa: "pics/thriller.jpg",
+        descricao: "O álbum mais vendido da história.",
+        musicas: ["Billie Jean", "Beat It", "Thriller", "Human Nature"]
+    },
+    {
+        titulo: "BAD (1987)",
+        capa: "pics/bad.jpg",
+        descricao: "Consolidou o título de Rei do Pop.",
+        musicas: ["Bad", "Smooth Criminal", "Leave Me Alone"]
+    }
+];
+
+// O segredo está aqui: o nome tem de ser IGUAL ao do HTML
+const container = document.getElementById('containerdisc'); 
+
+if (container) {
+    albuns.forEach(album => {
+        container.innerHTML += `
+            <details class="album-bloco">
+                <summary class="album-titulo">${album.titulo}</summary>
+                <div class="album-conteudo">
+                    <div class="header-album">
+                        <img src="${album.capa}" class="capa-album">
+                        <div class="info-texto-album">
+                            <p class="txt-album">${album.descricao}</p>
+                        </div>
+                    </div>
+                    <div class="lista-musicas">
+                        ${album.musicas.map(m => `<div class="item-musica">${m}</div>`).join('')}
+                    </div>
+                </div>
+            </details>
+        `;
+    });
+} else {
+    console.error("Não encontrei o elemento #containerdisc no HTML!");
+}
