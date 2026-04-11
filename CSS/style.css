@@ -6,6 +6,11 @@ body {
     scroll-behavior: smooth;
 }
 
+* {
+    box-sizing: border-box;
+    -webkit-text-size-adjust: none;
+}
+
 section {
     display: flex;
     justify-content: center;
