@@ -47,19 +47,31 @@ if (container) {
     console.error("Não encontrei o elemento #containerdisc no HTML!");
 }
 
-let ultimaPosicao = window.pageYOffset; // Guarda onde o scroll começou
+let ultimaPosicao = window.pageYOffset;
 
 window.onscroll = function() {
-    let posicaoAtual = window.pageYOffset; // Pega onde o scroll está agora
-    const navbar = document.getElementById("nav"); // Pega sua barra de navegação
-
+    let posicaoAtual = window.pageYOffset;
+    const navbar = document.getElementById("nav");
     if (ultimaPosicao > posicaoAtual) {
-        // Se a posição de antes era maior que a de agora, você está SUBINDO
         navbar.style.top = "0";
     } else {
-        // Se a posição de agora é maior, você está DESCENDO
-        navbar.style.top = "-100px"; // Ajuste esse valor para a altura da sua nav
+        navbar.style.top = "-100px";
     }
 
-    ultimaPosicao = posicaoAtual; // Atualiza para a próxima vez que scrollar
+    ultimaPosicao = posicaoAtual;
 }
+
+document.querySelectorAll('nav a').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault(); // Impede o comportamento padrão de adicionar ao histórico
+
+        const targetId = this.getAttribute('href');
+        const targetElement = document.querySelector(targetId);
+
+        if (targetElement) {
+            targetElement.scrollIntoView({
+                behavior: 'smooth' // Faz aquele efeito de deslizar suave
+            });
+        }
+    });
+});
