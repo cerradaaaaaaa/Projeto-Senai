@@ -57,3 +57,18 @@ window.onscroll = function() {
 
     ultimaPosicao = posicaoAtual;
 }
+
+document.querySelectorAll('nav a').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault(); // Impede o comportamento padrão de adicionar ao histórico
+
+        const targetId = this.getAttribute('href');
+        const targetElement = document.querySelector(targetId);
+
+        if (targetElement) {
+            targetElement.scrollIntoView({
+                behavior: 'smooth' // Faz aquele efeito de deslizar suave
+            });
+        }
+    });
+});
