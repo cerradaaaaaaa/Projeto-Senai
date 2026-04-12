@@ -2,8 +2,7 @@ const albuns = [
     {
         titulo: "THRILLER (1982)",
         capa: "pics/thriller.jpg",
-        descricao: "Um álbum icônico de 1982, com grandes sucessos e ",
-        descricao2: "o mais vendido da história.",
+        descricao: "Um álbum icônico de 1982, com grandes sucessos e o mais vendido da história.",
         musicas: ["Billie Jean", "Beat It", "Thriller", "Human Nature"],
         qrCode: "pics/frame.jpg"
         
@@ -11,8 +10,7 @@ const albuns = [
     {
         titulo: "BAD (1987)",
         capa: "pics/bad.png",
-        descricao: "Consolidou seu sucesso mundial com.",
-        descricao2: "um estilo marcante de pop, funk e R&B",
+        descricao: "Consolidou seu sucesso mundial com um estilo marcante de pop, funk e R&Bb",
         musicas: ["Bad", "Smooth Criminal", "Leave Me Alone"],
         qrCode: "pics/qr bad.png"
       
@@ -32,7 +30,6 @@ if (container) {
                         <img src="${album.capa}" class="capa-album">
                         <div class="info-texto-album">
                             <p class="txt-album">${album.descricao}</p>
-                            <p class="txt-album">${album.descricao2}</p>
                         </div>
                         <img src="${album.qrCode}" class="qrestilo">
                     </div>

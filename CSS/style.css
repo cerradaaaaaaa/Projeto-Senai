@@ -4,6 +4,12 @@ body {
     margin: 0;
     padding-top: 100px;
     scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+    -webkit-text-size-adjust: none;
 }
 
 section {
@@ -33,6 +39,7 @@ h4 {
 }
 
 #nav {
+    user-select: none;
     background-color: #000000;
     padding: 20px;
     border-bottom: 1px solid #D4AF37;
@@ -47,6 +54,7 @@ h4 {
 }
 
 nav a {
+    user-select: none;
     text-decoration: none;
     color: #D4AF37;
     font-size: 20px;
@@ -114,6 +122,20 @@ nav a:hover{
     border-bottom: #D4AF37 solid 1px;
 }
 
+.foto-dir {
+    width: 700px;
+    position: absolute;
+    left: -100px;
+    z-index: -1;
+}
+
+.foto-esq {
+    width: 700px;
+    position: absolute;
+    right: -150px;
+    z-index: -1;
+}
+
 .subtit {
     margin-top: 50px; 
     color: #D4AF37;
@@ -123,6 +145,7 @@ nav a:hover{
 }
 
 .txt {
+    text-shadow: 0px 0px 10px #000000;
     margin-top: 30px;
     margin-bottom: 60px;
     line-height: 1.8; 
@@ -219,6 +242,13 @@ ul {
     height: 150px;
     border: 1px solid #D4AF37;
     object-fit: cover;
+    transition:0.3s;
+}
+
+.capa-album:hover {
+    scale: 1.1;
+    transform: rotate(-2deg);
+    box-shadow:-4px 4px 10px #000000;
 }
 
 .txt-album {
@@ -244,7 +274,7 @@ ul {
     padding: 40px 20px;
     box-shadow: 0px 0px 10px #000000;
     margin-top: 30px;
-    border-radius: 8px;
+    border-radius: 20px;
     margin-bottom: 80px;
 }
 
