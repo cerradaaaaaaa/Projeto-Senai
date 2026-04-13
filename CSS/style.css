@@ -314,4 +314,124 @@ ul {
     margin-left: auto; 
 }
 
+.header-premio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 
+.he
+
+.sub-txt {
+    font-size: 0.8em;
+    color: #d4af37;
+    opacity: 0.8;
+    margin-top: 4px;
+}
+
+.badge-inside {
+    display: block;
+    color: #fff;
+    font-weight: bold;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #d4af37;
+    padding-bottom: 5px;
+}
+
+@media (max-width: 768px) {
+
+    body {
+        padding-top: 70px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 10px;
+        margin: 2px;
+    }
+
+    #introdu {
+        margin-top: 150px;
+        margin-bottom: 200px;
+    }
+
+    #ftintro {
+        height: 250px;
+    }
+
+    #introdu h1 {
+        font-size: 28px;
+        letter-spacing: 5px;
+    }
+
+    #introdu h2 {
+        font-size: 16px;
+    }
+
+    #introdu h3 {
+        font-size: 14px;
+        letter-spacing: 5px;
+    }
+
+    .cite {
+        font-size: 13px;
+    }
+
+    .txt {
+        font-size: 16px;
+        line-height: 1.6;
+        max-width: 95%;
+    }
+
+    .subtit {
+        font-size: 22px;
+    }
+
+
+    .listas {
+        font-size: 16px;
+    }
+
+    .foto-dir,
+    .foto-esq {
+        display: none;
+    }
+
+    .header-album {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .capa-album {
+        width: 120px;
+        height: 120px;
+    }
+
+    .txt-album {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .qrestilo {
+        width: 140px;
+        height: 140px;
+        margin: 0;
+    }
+
+    .item-musica {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .moldura {
+        padding: 20px 10px;
+    }
+
+}
